@@ -1,0 +1,13 @@
+{
+  "module_name": "palletizer-102",
+  "visibility": "private",
+  "namespace": "mightycopperandroid",
+  "language": "python",
+  "resource_type": "component",
+  "resource_subtype": "generic",
+  "model_name": "palletizer",
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2026-12-21T01:07:15.99275228Z",
+  "module_readme_link": "README.md"
+}
