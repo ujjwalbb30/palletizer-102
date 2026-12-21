@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/ujjwalbb30/palletizer-102",
   "description": "Modular generic component: palletizer, it palletizes.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
